@@ -1,0 +1,4 @@
+interface:
+  display_name: "MHW 人物转 HD2 IAS"
+  short_description: "转换 MHW 人物装备、动态骨骼和材质，生成指定 HD2 装备的 IAS 模组"
+  default_prompt: "请用 $mhw-to-hd2-ias 将我的 MHW 人物模组适配到指定 HD2 装备，生成并验证 IAS ZIP。"

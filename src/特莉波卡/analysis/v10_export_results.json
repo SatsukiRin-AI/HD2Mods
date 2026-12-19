@@ -1,0 +1,19 @@
+{
+  "files": [
+    "85d392768bf6a259.patch_0",
+    "85d392768bf6a259.patch_0.gpu_resources",
+    "85d392768bf6a259.patch_0.hd2irpack.zip",
+    "85d392768bf6a259.patch_0.stream"
+  ],
+  "materials": {
+    "arm@Ch_Pl_Standard_Mt__1": "10f7d769473eb936",
+    "arm@Ch_Pl_Standard_Mt__2": "fcf773238faac73b",
+    "arm@Ch_Pl_Standard_Mt__3": "e3954df6111becdb",
+    "arm@Ch_Pl_Standard_Mt__4": "efaeb6430196b62b",
+    "body@Ch_Pl_Standard_Mt__1": "f40ffb6e8620895c",
+    "body@Ch_Pl_Standard_Mt__2": "dd416987fe2aa620",
+    "body@Ch_Pl_Standard_Mt__3": "8929f50549bf6302",
+    "leg@Ch_Pl_Standard_Mt__1": "9ea1d9c57453751f",
+    "wst@Ch_Pl_Standard_Mt__1": "bd2b6d9a473c59d7"
+  }
+}

@@ -1,0 +1,154 @@
+{
+  "parts": {
+    "Torso": {
+      "vertices": 42340,
+      "faces": 70290,
+      "weighted_bones": 66,
+      "required_bones": 88,
+      "chains": 9,
+      "colliders": 4,
+      "materials": [
+        "body@Ch_Pl_Standard_Mt__2",
+        "body@Ch_Pl_Standard_Mt__1",
+        "body@Ch_Pl_Standard_Mt__3"
+      ]
+    },
+    "RightArm": {
+      "vertices": 9693,
+      "faces": 13051,
+      "weighted_bones": 10,
+      "required_bones": 16,
+      "chains": 2,
+      "colliders": 0,
+      "materials": [
+        "arm@Ch_Pl_Standard_Mt__4"
+      ]
+    },
+    "LeftArm": {
+      "vertices": 10673,
+      "faces": 18612,
+      "weighted_bones": 1,
+      "required_bones": 6,
+      "chains": 0,
+      "colliders": 0,
+      "materials": [
+        "arm@Ch_Pl_Standard_Mt__2",
+        "arm@Ch_Pl_Standard_Mt__1",
+        "arm@Ch_Pl_Standard_Mt__3"
+      ]
+    },
+    "Hips": {
+      "vertices": 19881,
+      "faces": 29120,
+      "weighted_bones": 12,
+      "required_bones": 17,
+      "chains": 1,
+      "colliders": 0,
+      "materials": [
+        "leg@Ch_Pl_Standard_Mt__1",
+        "wst@Ch_Pl_Standard_Mt__1"
+      ]
+    }
+  },
+  "warnings": [],
+  "chains": [
+    {
+      "part": "Shared",
+      "index": 0,
+      "nodes": 2,
+      "name": "Torso_ctc_00"
+    },
+    {
+      "part": "Shared",
+      "index": 1,
+      "nodes": 2,
+      "name": "Torso_ctc_01"
+    },
+    {
+      "part": "Shared",
+      "index": 2,
+      "nodes": 2,
+      "name": "Torso_ctc_02"
+    },
+    {
+      "part": "Shared",
+      "index": 3,
+      "nodes": 2,
+      "name": "Torso_ctc_03"
+    },
+    {
+      "part": "Shared",
+      "index": 4,
+      "nodes": 5,
+      "name": "Torso_ctc_04"
+    },
+    {
+      "part": "Shared",
+      "index": 5,
+      "nodes": 5,
+      "name": "Torso_ctc_05"
+    },
+    {
+      "part": "Shared",
+      "index": 6,
+      "nodes": 5,
+      "name": "Torso_ctc_06"
+    },
+    {
+      "part": "Shared",
+      "index": 7,
+      "nodes": 5,
+      "name": "Torso_ctc_07"
+    },
+    {
+      "part": "Shared",
+      "index": 8,
+      "nodes": 5,
+      "name": "Torso_ctc_08"
+    },
+    {
+      "part": "Shared",
+      "index": 9,
+      "nodes": 5,
+      "name": "RightArm_ctc_09"
+    },
+    {
+      "part": "Shared",
+      "index": 10,
+      "nodes": 5,
+      "name": "RightArm_ctc_10"
+    },
+    {
+      "part": "Shared",
+      "index": 11,
+      "nodes": 5,
+      "name": "Hips_ctc_11"
+    }
+  ],
+  "colliders": [
+    {
+      "part": "Shared",
+      "index": 0,
+      "bone": "r_thigh",
+      "dynamic": "STATIC"
+    },
+    {
+      "part": "Shared",
+      "index": 1,
+      "bone": "l_thigh",
+      "dynamic": "STATIC"
+    },
+    {
+      "part": "Shared",
+      "index": 2,
+      "bone": "l_knee",
+      "dynamic": "STATIC"
+    },
+    {
+      "part": "Shared",
+      "index": 3,
+      "bone": "r_knee",
+      "dynamic": "STATIC"
+    }
+  ]
+}

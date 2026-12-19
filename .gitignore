@@ -1,0 +1,8 @@
+__pycache__/
+*.py[cod]
+*.blend[0-9]*
+*.log
+*.bak
+.env*
+Thumbs.db
+Desktop.ini

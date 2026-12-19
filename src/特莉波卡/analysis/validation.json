@@ -1,0 +1,46 @@
+{
+  "file": "../../IAS/特莉波卡_v8_RS-89_IAS.zip",
+  "sha256": "50efac39c7dcce7a6b6fba1903ca580f04921bd2a06f50806ff363ca3935b5ba",
+  "packages": {
+    "804e40c3115e9650": 17,
+    "85d392768bf6a259": 111
+  },
+  "profiles": {
+    "e943246942f088e7": 1,
+    "7cf82a0d369e9cb0": 1,
+    "feaa2047dae28241": 11,
+    "c0e02ec9f30a4867": 11
+  },
+  "chains": 12,
+  "routes": 23,
+  "equipment": {
+    "head": {
+      "archive": "804e40c3115e9650",
+      "equipment": "d05754cd"
+    },
+    "body": {
+      "archive": "85d392768bf6a259",
+      "equipment": "aed67d10"
+    }
+  },
+  "materials": 9,
+  "manifest": {
+    "Version": 1,
+    "Guid": "e31fbb3c-77bd-55af-ab4a-7d96e1b9ff25",
+    "Name": "RS-89 暗影典范 特莉波卡_v8 IAS Patch",
+    "Options": [
+      {
+        "Name": "启用",
+        "Include": [
+          "Addon"
+        ]
+      }
+    ],
+    "Author": "",
+    "Description": "配合 IAS Patch 前置与物理解算 RC3.7.20 以上使用。"
+  },
+  "ias": {
+    "path": "../../IAS/特莉波卡_v8_RS-89_IAS.zip",
+    "kind": "ready"
+  }
+}

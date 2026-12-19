@@ -1,0 +1,26 @@
+from __future__ import annotations
+
+from pathlib import Path
+
+from native_stock import NativeBundles
+
+ROOT = Path(__file__).resolve().parents[1]
+GAME = Path(r"E:\SteamLibrary\steamapps\common\Helldivers 2")
+OUTPUT = ROOT / "build" / "stock_archives"
+ARCHIVES = ('85d392768bf6a259', '804e40c3115e9650')
+
+
+def main():
+    OUTPUT.mkdir(parents=True, exist_ok=True)
+    with NativeBundles(GAME) as bundles:
+        for archive in ARCHIVES:
+            for suffix in ("", ".gpu_resources", ".stream"):
+                name = archive + suffix
+                size = bundles.packages[name]["size"]
+                target = OUTPUT / name
+                target.write_bytes(bundles.region(name, 0, size))
+                print(f"{name}: {size} bytes")
+
+
+if __name__ == "__main__":
+    main()

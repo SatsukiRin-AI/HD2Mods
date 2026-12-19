@@ -1,0 +1,30 @@
+{
+  "body": {
+    "schema": 1,
+    "id": "HD2STOCK_body_aed67d10",
+    "domain": "body",
+    "archive": "85d392768bf6a259",
+    "appearances": [
+      "aed67d10"
+    ],
+    "mode": "BASE",
+    "controls": [],
+    "display_name": "RS-89 暗影典范"
+  },
+  "head": {
+    "schema": 1,
+    "id": "HD2STOCK_helmet_d05754cd",
+    "domain": "helmet",
+    "archive": "804e40c3115e9650",
+    "appearances": [
+      "d05754cd"
+    ],
+    "mode": "BASE",
+    "controls": [],
+    "display_name": "RS-89 暗影典范头盔"
+  },
+  "name": "TelibokaV8",
+  "src": "source/修复脱鞋脚底穿模的特莉波卡替换冰狼最终版）.zip",
+  "sha256": "de41b14937b0a21783e701ab5c440a835de8d12409f0d847e68fe637dad39894",
+  "suffix": "105_0000"
+}

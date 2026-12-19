@@ -1,0 +1,56 @@
+{
+  "arm@Ch_Pl_Standard_Mt__1": {
+    "base": "shipin",
+    "rmt": "shipin",
+    "normal": null,
+    "template": "7d300be623246b16"
+  },
+  "arm@Ch_Pl_Standard_Mt__2": {
+    "base": "yanjing",
+    "rmt": "yanjing",
+    "normal": null,
+    "template": "7d300be623246b16"
+  },
+  "arm@Ch_Pl_Standard_Mt__3": {
+    "base": "lian",
+    "rmt": "lian",
+    "normal": null,
+    "template": "7d300be623246b16"
+  },
+  "arm@Ch_Pl_Standard_Mt__4": {
+    "base": "tofa",
+    "rmt": "tofa",
+    "normal": null,
+    "template": "7d300be623246b16"
+  },
+  "body@Ch_Pl_Standard_Mt__1": {
+    "base": "bodyEM",
+    "rmt": "bodyEM",
+    "normal": null,
+    "template": "7d300be623246b16"
+  },
+  "body@Ch_Pl_Standard_Mt__2": {
+    "base": "yifu",
+    "rmt": "yifu",
+    "normal": null,
+    "template": "7d300be623246b16"
+  },
+  "body@Ch_Pl_Standard_Mt__3": {
+    "base": "shipin",
+    "rmt": "shipin",
+    "normal": null,
+    "template": "7d300be623246b16"
+  },
+  "leg@Ch_Pl_Standard_Mt__1": {
+    "base": "yifu",
+    "rmt": "yifu",
+    "normal": null,
+    "template": "7d300be623246b16"
+  },
+  "wst@Ch_Pl_Standard_Mt__1": {
+    "base": "pif",
+    "rmt": "pif",
+    "normal": null,
+    "template": "7d300be623246b16"
+  }
+}
