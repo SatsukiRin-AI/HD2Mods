@@ -4,10 +4,11 @@ def inventory(path):
  with zipfile.ZipFile(path) as pack:
   result={'manifest':json.loads(pack.read('manifest.json'))}
   remote='1bb8a056fc409587'
-  archives=[main,common]+([remote] if '0/'+remote+'.patch_0' in pack.namelist() else [])
+  folder='' if main+'.patch_0' in pack.namelist() else '0/'
+  archives=[main,common]+([remote] if folder+remote+'.patch_0' in pack.namelist() else [])
   assert len(pack.namelist())==1+3*len(archives)
   for ar in archives:
-   prefix='0/'+ar+'.patch_0'
+   prefix=folder+ar+'.patch_0'
    d=pack.read(prefix);g=pack.read(prefix+'.gpu_resources')
    assert not pack.read(prefix+'.stream')
    entries=parts(d,g)

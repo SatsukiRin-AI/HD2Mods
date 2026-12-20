@@ -9,15 +9,16 @@ def verify(path,orig,blue):
  report=inventory(path)
  with zipfile.ZipFile(path) as pkg, zipfile.ZipFile(orig) as src:
   assert pkg.testzip() is None
+  assert all('/' not in name for name in pkg.namelist())
   edited=unpack(pkg,main);old=unpack(src,main);aux=unpack(pkg,remote)
   assert len(aux)==7 and len(old)+7==len(edited)
   assert all(edited[k]==v for k,v in old.items())
   assert all(edited[k]==v for k,v in aux.items())
   for name in src.namelist():
-   if common in name:assert pkg.read(name)==src.read(name)
+   if common in name:assert pkg.read(Path(name).name)==src.read(name)
   report['min_clearance_mm']=clearance(edited)
   for arch in [main,remote]:
-   records=rows(pkg.read('0/'+arch+'.patch_0'))
+   records=rows(pkg.read(arch+'.patch_0'))
    base={(r[0],r[1]):r[5:7] for r in rows(Path('stock/'+arch).read_bytes())}
    for r in records:
     if r[1]==types['unit'] and r[:2] in base:assert base[r[:2]]==r[5:7]
@@ -71,11 +72,11 @@ def assemble(blue):
     '含新遥控器、随动结晶扳机和保险销。完整保留 V5 引爆特效、技能音轨与 40 米边界。停用旧版，两款选一，放在 Clear Sight 下方。')
   dest.writestr('manifest.json',json.dumps(meta,ensure_ascii=False,indent=2))
   for name in src.namelist():
-   if common in name:dest.writestr(name,src.read(name))
+   if common in name:dest.writestr(Path(name).name,src.read(name))
   current=unpack(src,main)
   assert not current.keys()&items.keys()
   for a,records in [(main,current|items),(remote,items)]:
-   patch(dest,a,[(int(k,16),int(t,16),d,g)for (k,t),(d,g)in records.items()])
+   patch(dest,a,[(int(k,16),int(t,16),d,g)for (k,t),(d,g)in records.items()],prefix='')
  verify(path,source,blue)
 if __name__=='__main__':
  for blue in [False,True]:assemble(blue)

@@ -133,7 +133,8 @@ def revise(entries,blue):
   if not any(r[2]==mid for r in refs):entries.pop(asset(mid,'material'),None)
  return names
 def unpack(pack,ar):
- n='0/'+ar+'.patch_0'
+ n=ar+'.patch_0'
+ if n not in pack.namelist():n='0/'+n
  return parts(pack.read(n),pack.read(n+'.gpu_resources'))
 def check(path,base,blue,bank,log,names):
  report=inventory(path)

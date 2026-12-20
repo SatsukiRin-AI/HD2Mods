@@ -4,7 +4,7 @@ from collections import OrderedDict
 types=dict(animation=0x931e336d7646cc26,particles=0xa8193123526fad64,material=0xeac0b497876adedf,texture=0xcd4238c6a0c69e32,unit=0xe0a48d0be9a7453f)
 types['wwise_bank']=0x535a7bd3e650d799
 common='9ba626afa44a3aa3'
-def patch(out,archive,records):
+def patch(out,archive,records,*,prefix='0/'):
  old=z.read('0/'+archive+'.patch_0')
  stock=Path('stock/'+archive)
  offsets={(r[0],r[1]):r[5:7] for r in rows(old)+(rows(stock.read_bytes()) if stock.exists() else [])}
@@ -22,7 +22,7 @@ def patch(out,archive,records):
    header.extend(struct.pack('<7Q6I',id,t,base+len(toc),0,len(gpu),*offsets.get((id,t),(0,0)),len(d),0,len(g),16,64,n))
    toc.extend(d);gpu.extend(g)
  assert len(header)==base
- name='0/'+archive+'.patch_0'
+ name=prefix+archive+'.patch_0'
  out.writestr(name,header+toc)
  out.writestr(name+'.gpu_resources',gpu)
  out.writestr(name+'.stream',b'')

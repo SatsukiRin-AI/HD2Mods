@@ -9,7 +9,7 @@ from pathlib import Path
 import numpy as np
 
 ARCHIVE = '18235e0c9ec0e636'
-TOC = '0/' + ARCHIVE + '.patch_0'
+TOC = ARCHIVE + '.patch_0'
 AVATAR = 0x4d1c334d294dfa97
 ANIM = 0x931e336d7646cc26
 CLIPS = {0x7d4eb218add66e07, 0xc2c1005acd104f3c}
@@ -223,8 +223,9 @@ def main():
     args.out.mkdir(parents=True,exist_ok=True)
     output=args.out/(json.loads(manifest)['Name']+'.zip')
     with zipfile.ZipFile(output,'w') as z:
-        for path, payload in [('manifest.json',manifest),(TOC,blob),(TOC+'.gpu_resources',b''),(TOC+'.stream',b'')]:
-            z.writestr(zipfile.ZipInfo(path,(2026,12,20,0,0,0)),payload,compress_type=zipfile.ZIP_DEFLATED)
+        # Arsenal scans the root for packages without manifest options.
+        for path, payload in [(TOC,blob),(TOC+'.gpu_resources',b''),(TOC+'.stream',b''),('manifest.json',manifest)]:
+            z.writestr(zipfile.ZipInfo(path,(2026,12,21,0,0,0)),payload,compress_type=zipfile.ZIP_DEFLATED)
     with zipfile.ZipFile(output) as z:
         assert z.testzip() is None and z.read(TOC)==blob
     print('PATCH',hashlib.sha256(blob).hexdigest())
