@@ -1,0 +1,308 @@
+{
+  "parts": {
+    "Torso": {
+      "vertices": 57954,
+      "faces": 60610,
+      "weighted_bones": 47,
+      "required_bones": 56,
+      "chains": 12,
+      "colliders": 6,
+      "materials": [
+        "body@VFX_Standard__1",
+        "body@VFX_Standard__2",
+        "body@VFX_Standard__4",
+        "body@Ch_Skin_Mt__7.002"
+      ]
+    },
+    "RightArm": {
+      "vertices": 9822,
+      "faces": 7227,
+      "weighted_bones": 27,
+      "required_bones": 32,
+      "chains": 2,
+      "colliders": 0,
+      "materials": [
+        "arm@VFX_Standard__1",
+        "body@VFX_Standard__1",
+        "wst@VFX_Standard__1.001",
+        "wst@VFX_Standard__2"
+      ]
+    },
+    "LeftArm": {
+      "vertices": 9865,
+      "faces": 7284,
+      "weighted_bones": 27,
+      "required_bones": 32,
+      "chains": 2,
+      "colliders": 0,
+      "materials": [
+        "arm@VFX_Standard__1",
+        "body@VFX_Standard__1",
+        "wst@VFX_Standard__1.001",
+        "wst@VFX_Standard__2"
+      ]
+    },
+    "Hips": {
+      "vertices": 39759,
+      "faces": 32643,
+      "weighted_bones": 29,
+      "required_bones": 47,
+      "chains": 6,
+      "colliders": 0,
+      "materials": [
+        "wst@VFX_Standard__1.001",
+        "wst@VFX_Standard__2",
+        "body@VFX_Standard__1"
+      ]
+    }
+  },
+  "warnings": [],
+  "chains": [
+    {
+      "part": "Shared",
+      "index": 0,
+      "nodes": 2,
+      "name": "Torso_ctc_00"
+    },
+    {
+      "part": "Shared",
+      "index": 1,
+      "nodes": 2,
+      "name": "Torso_ctc_01"
+    },
+    {
+      "part": "Shared",
+      "index": 2,
+      "nodes": 2,
+      "name": "Torso_ctc_02"
+    },
+    {
+      "part": "Shared",
+      "index": 3,
+      "nodes": 2,
+      "name": "Torso_ctc_03"
+    },
+    {
+      "part": "Shared",
+      "index": 4,
+      "nodes": 7,
+      "name": "Torso_ctc_04"
+    },
+    {
+      "part": "Shared",
+      "index": 5,
+      "nodes": 7,
+      "name": "Torso_ctc_05"
+    },
+    {
+      "part": "Shared",
+      "index": 6,
+      "nodes": 2,
+      "name": "Torso_ctc_06"
+    },
+    {
+      "part": "Shared",
+      "index": 7,
+      "nodes": 2,
+      "name": "Torso_ctc_07"
+    },
+    {
+      "part": "Shared",
+      "index": 8,
+      "nodes": 5,
+      "name": "Torso_ctc_08"
+    },
+    {
+      "part": "Shared",
+      "index": 9,
+      "nodes": 5,
+      "name": "Torso_ctc_09"
+    },
+    {
+      "part": "Shared",
+      "index": 10,
+      "nodes": 4,
+      "name": "Torso_ctc_10"
+    },
+    {
+      "part": "Shared",
+      "index": 11,
+      "nodes": 4,
+      "name": "Torso_ctc_11"
+    },
+    {
+      "part": "Shared",
+      "index": 12,
+      "nodes": 3,
+      "name": "LeftArm_ctc_12"
+    },
+    {
+      "part": "Shared",
+      "index": 13,
+      "nodes": 3,
+      "name": "RightArm_ctc_13"
+    },
+    {
+      "part": "Shared",
+      "index": 14,
+      "nodes": 4,
+      "name": "RightArm_ctc_14"
+    },
+    {
+      "part": "Shared",
+      "index": 15,
+      "nodes": 4,
+      "name": "LeftArm_ctc_15"
+    },
+    {
+      "part": "Shared",
+      "index": 16,
+      "nodes": 4,
+      "name": "Hips_ctc_16"
+    },
+    {
+      "part": "Shared",
+      "index": 17,
+      "nodes": 4,
+      "name": "Hips_ctc_17"
+    },
+    {
+      "part": "Shared",
+      "index": 18,
+      "nodes": 4,
+      "name": "Hips_ctc_18"
+    },
+    {
+      "part": "Shared",
+      "index": 19,
+      "nodes": 4,
+      "name": "Hips_ctc_19"
+    },
+    {
+      "part": "Shared",
+      "index": 20,
+      "nodes": 4,
+      "name": "Hips_ctc_20"
+    },
+    {
+      "part": "Shared",
+      "index": 21,
+      "nodes": 4,
+      "name": "Hips_ctc_21"
+    }
+  ],
+  "colliders": [
+    {
+      "part": "Shared",
+      "index": 0,
+      "bone": "spine1",
+      "dynamic": "STATIC"
+    },
+    {
+      "part": "Shared",
+      "index": 1,
+      "bone": "chest",
+      "dynamic": "STATIC"
+    },
+    {
+      "part": "Shared",
+      "index": 2,
+      "bone": "r_clavicle",
+      "dynamic": "STATIC"
+    },
+    {
+      "part": "Shared",
+      "index": 3,
+      "bone": "r_shoulder",
+      "dynamic": "STATIC"
+    },
+    {
+      "part": "Shared",
+      "index": 4,
+      "bone": "l_clavicle",
+      "dynamic": "STATIC"
+    },
+    {
+      "part": "Shared",
+      "index": 5,
+      "bone": "l_shoulder",
+      "dynamic": "STATIC"
+    }
+  ],
+  "ctc_cross_part_note": {
+    "part": "wst",
+    "skipped_short_chains": [
+      [
+        187,
+        188
+      ],
+      [
+        193,
+        194
+      ]
+    ],
+    "covered_by_body_chains": [
+      [
+        186,
+        187,
+        188,
+        189,
+        190
+      ],
+      [
+        191,
+        192,
+        193,
+        194
+      ]
+    ],
+    "reason": "Body-only bones already simulated by longer body CTC chains; avoid duplicate subchains"
+  },
+  "source_helm": {
+    "destination": "Torso",
+    "mesh_count": 1,
+    "vertex_count": 3,
+    "weighted_functions": [
+      13
+    ]
+  },
+  "excluded_overlay": {
+    "source": "leg@XR",
+    "vertices": 23277,
+    "faces": 28813,
+    "reason": "Extra full character with a different arm rest pose and no matching MRL3. Source retained."
+  },
+  "Torso_partition": {
+    "RightArm": 965,
+    "LeftArm": 1027,
+    "Torso": 61894
+  },
+  "Hips_partition": {
+    "RightArm": 2974,
+    "LeftArm": 2939,
+    "Hips": 31359
+  },
+  "pendant": {
+    "vertices": 912,
+    "faces": 1284,
+    "groups": [
+      "boss",
+      "hips",
+      "spine1",
+      "wst_MhBone_152",
+      "wst_MhBone_153",
+      "wst_MhBone_158",
+      "wst_MhBone_159"
+    ],
+    "min_gap_mm": 5.431853234767914,
+    "max_gap_mm": 62.32982873916626,
+    "owner": "Hips",
+    "retired_chain": [
+      "MhBone_176",
+      "MhBone_177",
+      "MhBone_178",
+      "MhBone_179",
+      "MhBone_180"
+    ]
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "rest": {
+    "Torso": {
+      "longest_edge_cm": 17.543329298496246,
+      "max_growth_cm": 2.9802322387695312e-06
+    },
+    "LeftArm": {
+      "longest_edge_cm": 7.722827792167664,
+      "max_growth_cm": 2.3096799850463867e-05
+    },
+    "RightArm": {
+      "longest_edge_cm": 7.724539190530777,
+      "max_growth_cm": 1.648440957069397e-05
+    },
+    "Hips": {
+      "longest_edge_cm": 11.813291162252426,
+      "max_growth_cm": 1.173466444015503e-05
+    },
+    "seam_points": 48,
+    "max_gap_mm": 0.0
+  },
+  "flex": {
+    "Torso": {
+      "longest_edge_cm": 17.543329298496246,
+      "max_growth_cm": 2.9802322387695312e-06
+    },
+    "LeftArm": {
+      "longest_edge_cm": 7.774218916893005,
+      "max_growth_cm": 0.9878143668174744
+    },
+    "RightArm": {
+      "longest_edge_cm": 7.774471491575241,
+      "max_growth_cm": 0.9990591555833817
+    },
+    "Hips": {
+      "longest_edge_cm": 11.813291162252426,
+      "max_growth_cm": 0.9204231202602386
+    },
+    "seam_points": 48,
+    "max_gap_mm": 0.0
+  }
+}

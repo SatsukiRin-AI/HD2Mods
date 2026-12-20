@@ -1,0 +1,58 @@
+[
+  {
+    "pose": "pendant",
+    "checked_faces": 1248,
+    "checked_vertices": 891,
+    "crossings": 0,
+    "closest_vertex_mm": 4.8846285790205
+  },
+  {
+    "pose": "forward",
+    "checked_faces": 1248,
+    "checked_vertices": 891,
+    "crossings": 0,
+    "closest_vertex_mm": 3.7670466117560863
+  },
+  {
+    "pose": "lean",
+    "checked_faces": 1248,
+    "checked_vertices": 891,
+    "crossings": 0,
+    "closest_vertex_mm": 5.3809271194040775
+  },
+  {
+    "pose": "swing",
+    "checked_faces": 1248,
+    "checked_vertices": 891,
+    "crossings": 0,
+    "closest_vertex_mm": 4.407735075801611
+  },
+  {
+    "pose": "turn",
+    "checked_faces": 1248,
+    "checked_vertices": 891,
+    "crossings": 0,
+    "closest_vertex_mm": 4.404567182064056
+  },
+  {
+    "pose": "stride",
+    "checked_faces": 1248,
+    "checked_vertices": 891,
+    "crossings": 0,
+    "closest_vertex_mm": 4.8846285790205
+  },
+  {
+    "pose": "inward",
+    "checked_faces": 1248,
+    "checked_vertices": 891,
+    "crossings": 0,
+    "closest_vertex_mm": 4.8846285790205
+  },
+  {
+    "pose": "twist",
+    "checked_faces": 1248,
+    "checked_vertices": 891,
+    "crossings": 0,
+    "closest_vertex_mm": 3.995941486209631
+  }
+]

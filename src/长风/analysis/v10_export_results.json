@@ -1,0 +1,17 @@
+{
+  "files": [
+    "41203170aae394c0.patch_0",
+    "41203170aae394c0.patch_0.gpu_resources",
+    "41203170aae394c0.patch_0.hd2irpack.zip",
+    "41203170aae394c0.patch_0.stream"
+  ],
+  "materials": {
+    "arm@VFX_Standard__1": "a919d3adaae32ffc",
+    "body@Ch_Skin_Mt__7": "1f8daa3cbc5a7fbd",
+    "body@VFX_Standard__1": "f14e09903be41d7a",
+    "body@VFX_Standard__2": "6f264cff6cdea4b2",
+    "body@VFX_Standard__4": "ce46789ebc71efc9",
+    "wst@VFX_Standard__1": "c03edb70d20dbe25",
+    "wst@VFX_Standard__2": "ccb0edfbe80f742b"
+  }
+}

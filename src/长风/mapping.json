@@ -1,0 +1,44 @@
+{
+  "arm@VFX_Standard__1": {
+    "base": "BML",
+    "rmt": "BML",
+    "normal": null,
+    "template": "7d300be623246b16"
+  },
+  "body@Ch_Skin_Mt__7": {
+    "base": "BML",
+    "rmt": "BML",
+    "normal": null,
+    "template": "7d300be623246b16"
+  },
+  "body@VFX_Standard__1": {
+    "base": "BML",
+    "rmt": "BML",
+    "normal": null,
+    "template": "7d300be623246b16"
+  },
+  "body@VFX_Standard__2": {
+    "base": "BML",
+    "rmt": "BML",
+    "normal": null,
+    "template": "7d300be623246b16"
+  },
+  "body@VFX_Standard__4": {
+    "base": "BML",
+    "rmt": "BML",
+    "normal": null,
+    "template": "7d300be623246b16"
+  },
+  "wst@VFX_Standard__1": {
+    "base": "BML",
+    "rmt": "BML",
+    "normal": null,
+    "template": "7d300be623246b16"
+  },
+  "wst@VFX_Standard__2": {
+    "base": "BML",
+    "rmt": "BML",
+    "normal": null,
+    "template": "7d300be623246b16"
+  }
+}

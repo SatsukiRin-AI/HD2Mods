@@ -1,0 +1,187 @@
+{
+  "pose_test": {
+    "rest": {
+      "Torso": {
+        "longest_edge_cm": 17.543329298496246,
+        "max_growth_cm": 2.9802322387695312e-06
+      },
+      "LeftArm": {
+        "longest_edge_cm": 7.722827792167664,
+        "max_growth_cm": 2.3096799850463867e-05
+      },
+      "RightArm": {
+        "longest_edge_cm": 7.724539190530777,
+        "max_growth_cm": 1.648440957069397e-05
+      },
+      "Hips": {
+        "longest_edge_cm": 11.813291162252426,
+        "max_growth_cm": 1.173466444015503e-05
+      },
+      "seam_points": 48,
+      "max_gap_mm": 0.0
+    },
+    "flex": {
+      "Torso": {
+        "longest_edge_cm": 17.543329298496246,
+        "max_growth_cm": 2.9802322387695312e-06
+      },
+      "LeftArm": {
+        "longest_edge_cm": 7.774218916893005,
+        "max_growth_cm": 0.9878143668174744
+      },
+      "RightArm": {
+        "longest_edge_cm": 7.774471491575241,
+        "max_growth_cm": 0.9990591555833817
+      },
+      "Hips": {
+        "longest_edge_cm": 11.813291162252426,
+        "max_growth_cm": 0.9204231202602386
+      },
+      "seam_points": 48,
+      "max_gap_mm": 0.0
+    }
+  },
+  "masks": {
+    "body": [
+      {
+        "material": "VFX_Standard__1",
+        "before": 14714,
+        "after": 14714,
+        "vertices": 9839
+      },
+      {
+        "material": "VFX_Standard__2",
+        "before": 8084,
+        "after": 24041,
+        "vertices": 30145
+      },
+      {
+        "material": "VFX_Standard__4",
+        "before": 24072,
+        "after": 25130,
+        "vertices": 20347
+      }
+    ],
+    "wst": [
+      {
+        "material": "VFX_Standard__1",
+        "before": 12098,
+        "after": 14057,
+        "vertices": 10014
+      },
+      {
+        "material": "VFX_Standard__2",
+        "before": 15508,
+        "after": 14883,
+        "vertices": 38608
+      },
+      {
+        "material": "VFX_Standard__2",
+        "before": 9056,
+        "after": 8332,
+        "vertices": 4564
+      }
+    ]
+  },
+  "status": "passed",
+  "file": "../../IAS/长风_v1_CM-21_IAS.zip",
+  "size": 30673625,
+  "sha256": "fbd12d8e87bea1eee0c27fd5567f3f48756d028706afe04b4ece183dcecb4886",
+  "ias_kind": "ready",
+  "zip_entries": [
+    "Addon/9ba626afa44a3aa3.patch_0",
+    "Addon/9ba626afa44a3aa3.patch_0.gpu_resources",
+    "Addon/9ba626afa44a3aa3.patch_0.stream",
+    "manifest.json"
+  ],
+  "packages": {
+    "41203170aae394c0": 146,
+    "fadecbde1e20ad47": 16
+  },
+  "routes": 29,
+  "chains_per_body_type": 22,
+  "profile_chain_total": 44,
+  "materials": 7,
+  "parts": {
+    "Torso": {
+      "vertices": 57954,
+      "required_bones": 56,
+      "chains": 12,
+      "colliders": 6
+    },
+    "RightArm": {
+      "vertices": 9822,
+      "required_bones": 32,
+      "chains": 2,
+      "colliders": 0
+    },
+    "LeftArm": {
+      "vertices": 9865,
+      "required_bones": 32,
+      "chains": 2,
+      "colliders": 0
+    },
+    "Hips": {
+      "vertices": 39759,
+      "required_bones": 47,
+      "chains": 6,
+      "colliders": 0
+    }
+  },
+  "toe_direction": {
+    "l": {
+      "toe": 0.12694941928286785,
+      "ball": 0.07494946967844056,
+      "foot": -0.05261834735752992
+    },
+    "r": {
+      "toe": 0.12694968407644028,
+      "ball": 0.0749497270214535,
+      "foot": -0.052618449410802494
+    }
+  },
+  "excluded_overlay": {
+    "source": "leg@XR",
+    "vertices": 23277,
+    "faces": 28813,
+    "reason": "Extra full character with a different arm rest pose and no matching MRL3. Source retained."
+  },
+  "ctc_cross_part_note": {
+    "part": "wst",
+    "skipped_short_chains": [
+      [
+        187,
+        188
+      ],
+      [
+        193,
+        194
+      ]
+    ],
+    "covered_by_body_chains": [
+      [
+        186,
+        187,
+        188,
+        189,
+        190
+      ],
+      [
+        191,
+        192,
+        193,
+        194
+      ]
+    ],
+    "reason": "Body-only bones already simulated by longer body CTC chains; avoid duplicate subchains"
+  },
+  "source_helm": {
+    "destination": "Torso",
+    "mesh_count": 1,
+    "vertex_count": 3,
+    "weighted_functions": [
+      13
+    ]
+  },
+  "game_testing": "required"
+}

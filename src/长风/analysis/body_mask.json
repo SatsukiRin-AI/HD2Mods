@@ -1,0 +1,20 @@
+[
+  {
+    "material": "VFX_Standard__1",
+    "before": 14714,
+    "after": 14714,
+    "vertices": 9839
+  },
+  {
+    "material": "VFX_Standard__2",
+    "before": 8084,
+    "after": 24041,
+    "vertices": 30145
+  },
+  {
+    "material": "VFX_Standard__4",
+    "before": 24072,
+    "after": 25130,
+    "vertices": 20347
+  }
+]

@@ -1,0 +1,39 @@
+{
+  "body": {
+    "schema": 1,
+    "id": "HD2STOCK_body_d52bb413",
+    "domain": "body",
+    "archive": "41203170aae394c0",
+    "appearances": [
+      "d52bb413"
+    ],
+    "mode": "BASE",
+    "controls": [],
+    "display_name": "CM-21 战壕护理员"
+  },
+  "head": {
+    "schema": 1,
+    "id": "HD2STOCK_helmet_bd1e5e84",
+    "domain": "helmet",
+    "archive": "fadecbde1e20ad47",
+    "appearances": [
+      "bd1e5e84"
+    ],
+    "mode": "BASE",
+    "controls": [],
+    "display_name": "CM-21 战壕护理员头盔"
+  },
+  "name": "ChangfengCM21Fix2",
+  "src": "source/长风.zip",
+  "sha256": "12f51ca629b0e4c1a9e7a058690d21e092507b8966141b76074d3e01469edf75",
+  "suffix": "026_0000",
+  "source_parts": [
+    "arm",
+    "body",
+    "helm",
+    "leg",
+    "wst"
+  ],
+  "helm_mapping": "Torso: preserved 3-vertex placeholder on bone function 13",
+  "material_mapping": "Job-local shared BML mapping; neutral MRA and flat normal"
+}
