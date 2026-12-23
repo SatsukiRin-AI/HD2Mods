@@ -1,4 +1,11 @@
 # Helldivers 2 公开模组
+
+## 芙兰 Fumo · IAS 跟随宠物 v1.0.0
+
+[下载宠物 ZIP](IAS/芙兰Fumo_跟随宠物_IAS_v1.0.0.zip) · [预览、安装与借物表](src/FlanFumo/read.md) · [校验值](SHA256SUMS)
+
+关闭面板后按 F10 召出或收起芙兰，按 F4 调整身高、跟随距离、水晶翼和摆动。需要 IAS 引导包，无需替换护甲。
+
 ## 长风 v1 · CM-21 战壕护理员
 
 [下载 IAS 成品](IAS/长风_v1_CM-21_IAS.zip) · [预览、安装与工程说明](src/长风/read.md) · [校验值](SHA256SUMS)
