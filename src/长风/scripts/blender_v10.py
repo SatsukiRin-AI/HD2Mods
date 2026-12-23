@@ -44,6 +44,8 @@ if not head:
                 if vs:print('BOUNDS',m.name,len(vs),[(round(min(a),3),round(max(a),3)) for a in zip(*(o.data.vertices[j].co for j in vs))],flush=True)
     from changfeng_fit import fit
     fit(arm,meshes)
+    from stride_fit import apply
+    apply(next(o for o in meshes if o["HD2BT_PartSlot"]=="Hips"))
     print('PHYS',len(project['chains']),flush=True)
     bpy.ops.wm.save_as_mainfile(filepath=os.environ['IAS_BUILD_FILE'])
     import blender_export_ias_v10 as export

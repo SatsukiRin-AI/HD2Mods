@@ -84,9 +84,9 @@
     ]
   },
   "status": "passed",
-  "file": "../../IAS/长风_v1_CM-21_IAS.zip",
-  "size": 30673625,
-  "sha256": "fbd12d8e87bea1eee0c27fd5567f3f48756d028706afe04b4ece183dcecb4886",
+  "file": "../../IAS/长风_v2_CM-21_IAS.zip",
+  "size": 30869801,
+  "sha256": "cfa6f265c01bbd6d211802cab00c012b8b846504c0be165e5edc3e80ba36a273",
   "ias_kind": "ready",
   "zip_entries": [
     "Addon/9ba626afa44a3aa3.patch_0",

@@ -49,7 +49,7 @@ def main():
         members.append({"archive": archive_id, "files": rows, "project": project})
     group = {
         "exported_at": datetime.datetime.now().astimezone().isoformat(),
-        "id": uuid.uuid5(uuid.NAMESPACE_URL, "ias-ChangfengCM21Fix2").hex if "IAS_PROJECT_ID" not in os.environ else uuid.uuid5(uuid.NAMESPACE_URL, os.environ["IAS_PROJECT_ID"]).hex,
+        "id": uuid.uuid5(uuid.NAMESPACE_URL, "ias-ChangfengCM21Run1").hex if "IAS_PROJECT_ID" not in os.environ else uuid.uuid5(uuid.NAMESPACE_URL, os.environ["IAS_PROJECT_ID"]).hex,
         "members": members,
         "name": os.environ.get("IAS_MODEL_NAME", "CM-21 战壕护理员 长风 IAS"),
         "schema": "HD2RuntimeGroup1",

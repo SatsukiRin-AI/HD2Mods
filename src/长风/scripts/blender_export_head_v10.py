@@ -72,7 +72,7 @@ def main():
     settings = bpy.context.scene.Hd2ToolPanelSettings
     settings.IndependentPackagingMode = True
     settings.IndependentIncludePhysics = False
-    settings.IndependentProjectName = "ChangfengCM21Fix2"
+    settings.IndependentProjectName = "ChangfengCM21Run1"
     settings.IndependentAuthorName = ""
     settings.IndependentAuthorHomepage = ""
     settings.IsChangeOutPath = True

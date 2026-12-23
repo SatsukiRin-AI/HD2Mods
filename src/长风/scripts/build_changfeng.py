@@ -11,7 +11,7 @@ from pipeline import A, run
 from finish import start, materials
 from convert import inspect_ready
 
-NAME = "ChangfengCM21Fix2"
+NAME = "ChangfengCM21Run1"
 STEPS = ["stock", "model", "export", "pack", "convert", "validate", "inspect"]
 
 
@@ -69,7 +69,7 @@ def main():
             )
         elif step == "inspect":
             inspect_ready(job)
-            run(job, "blender_pose_check", "audit_delivery")
+            run(job, "blender_pose_check", "blender_stride", "audit_delivery")
 
 
 if __name__ == "__main__":

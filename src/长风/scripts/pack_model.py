@@ -18,7 +18,7 @@ def main():
     target = OUTPUT / MODEL_FILENAME
     manifest = {
         "Version": 1,
-        "Guid": str(uuid.uuid5(uuid.NAMESPACE_URL, "ias-ChangfengCM21Fix2")),
+        "Guid": '7f86360f-db68-5df7-b2f8-0c39c391b01d',
         "Name": MODEL_NAME,
         "Description": "MHW IAS independent rig",
         "Options": [{"Name": "启用", "Include": ["Addon"]}],

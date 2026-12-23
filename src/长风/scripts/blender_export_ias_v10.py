@@ -172,7 +172,7 @@ def main():
     settings.IndependentPackagingMode = True
     settings.IndependentIncludePhysics = True
     sdk._independent_solver_scope = lambda plan: "single_unit"
-    settings.IndependentProjectName = "ChangfengCM21Fix2"
+    settings.IndependentProjectName = "ChangfengCM21Run1"
     settings.IndependentAuthorName = ""
     settings.IndependentAuthorHomepage = ""
     settings.IsChangeOutPath = True

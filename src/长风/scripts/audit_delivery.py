@@ -21,7 +21,7 @@ def main():
     assert validation["ias"]["kind"] == "ready"
     output = Path(validation["file"]).resolve()
     assert output.parent == ROOT / "dist"
-    assert output.name == "长风_挂饰修补版_CM-21_IAS.zip"
+    assert output.name == "长风_v2_CM-21_IAS.zip"
     assert hashlib.sha256(output.read_bytes()).hexdigest() == validation["sha256"]
 
     expected_archives = {job[domain]["archive"] for domain in ("body", "head")}

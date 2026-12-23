@@ -1,6 +1,6 @@
 {
-  "file": "../../IAS/长风_v1_CM-21_IAS.zip",
-  "sha256": "fbd12d8e87bea1eee0c27fd5567f3f48756d028706afe04b4ece183dcecb4886",
+  "file": "../../IAS/长风_v2_CM-21_IAS.zip",
+  "sha256": "cfa6f265c01bbd6d211802cab00c012b8b846504c0be165e5edc3e80ba36a273",
   "packages": {
     "41203170aae394c0": 146,
     "fadecbde1e20ad47": 16
@@ -31,7 +31,7 @@
   "manifest": {
     "Version": 1,
     "Guid": "4cce5c1e-2dd2-5376-92a3-fdb7ec402851",
-    "Name": "CM-21 战壕护理员 长风_挂饰修补版 IAS Patch",
+    "Name": "CM-21 战壕护理员 长风 v2 IAS Patch",
     "Options": [
       {
         "Name": "启用",
@@ -44,7 +44,8 @@
     "Description": "配合 IAS Patch 前置与物理解算 RC3.7.20 以上使用。"
   },
   "ias": {
-    "path": "../../IAS/长风_v1_CM-21_IAS.zip",
+    "path": "../../IAS/长风_v2_CM-21_IAS.zip",
     "kind": "ready"
-  }
+  },
+  "size": 30869801
 }
